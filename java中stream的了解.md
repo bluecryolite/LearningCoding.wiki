@@ -251,7 +251,7 @@ Stream<T> stream = Strem.of(...)
 在前述介绍中，出现了Map，出现了Reduce。是的，没错，如果你对Hadoop有所了解的话，这就是Hadoop中介绍的MapReduce的概念。  
 当然，Hadoop中的MapReduce的编程模型抽象得很底层(这和JDK版本无关)，编程也是一件痛苦的事情（[参看示例](https://github.com/bluecryolite/LearningHadoop/blob/master/src/WordCount.java)）  
 
-就用一个MapReduce的HelloWorld作为结束吧。当然，更简单的写法是在collect中做gruop和count，不过，既然是讲MapReduce，总不能既没有map，也没有reduce吧。
+就用一个MapReduce的HelloWorld作为结束吧，包含了分组、统计、并行、合并诸多操作。当然，更简单的写法是在collect中做gruop和count，不过，既然是讲MapReduce，总不能既没有map，也没有reduce吧。
 ```java
     /**
      * 使用MapReduce做词频统计
