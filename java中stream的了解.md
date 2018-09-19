@@ -288,3 +288,5 @@ Stream<T> stream = Strem.of(...)
         });
     }
 ```
+
+[文中的源码地址](https://github.com/bluecryolite/LearningCoding/tree/master/java/learning/lambda)
